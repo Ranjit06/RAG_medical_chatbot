@@ -1,0 +1,4 @@
+venv/
+logs/
+RAG_Medcal_Bot.egg-info
+.env
